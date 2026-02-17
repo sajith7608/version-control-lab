@@ -1,1 +1,1 @@
-Hello Git..[200~git init
+Hello Git..rm README.txt  README.txt
